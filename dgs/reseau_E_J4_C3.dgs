@@ -1,0 +1,50 @@
+DGS004
+reseau_PC1 0 0
+
+an S
+an T
+an P1
+an P2
+an P3
+an PC1
+an PC2
+an J1
+an J2
+an J3
+an J4
+an C1
+an C2
+an C3
+an C4
+
+ae e01 S > P1 cap:7
+ae e02 S > P2 cap:7
+ae e03 S > P3 cap:8
+ae e04 S > PC1 cap:5
+ae e05 S > PC2 cap:0
+
+ae e06 P1 > J1 cap:7
+ae e07 P2 > J1 cap:5
+ae e08 P2 > J2 cap:5
+ae e09 P3 > J2 cap:8
+ae e10 J1 > PC1 cap:2
+ae e11 J1 > J3 cap:2
+ae e12 J1 > PC2 cap:5
+ae e13 J2 > PC2 cap:3
+ae e14 J2 > J4 cap:6
+ae e15 J2 > C3 cap:2
+ae e16 PC1 > C1 cap:2
+ae e17 PC1 > J3 cap:1
+ae e18 PC2 > J3 cap:4
+ae e19 J3 > C1 cap:4
+ae e20 J3 > C2 cap:4
+ae e21 J3 > C3 cap:2
+ae e22 J4 > C3 cap:5
+ae e23 J4 > C4 cap:3
+
+ae e24 C1 > T cap:5
+ae e25 C2 > T cap:4
+ae e26 C3 > T cap:5
+ae e27 C4 > T cap:3
+ae e28 PC1 > T cap:2
+ae e29 PC2 > T cap:2
